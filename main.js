@@ -153,6 +153,9 @@ function main() {
 }
 
 async function playNext() {
+	// clear timeout if set
+	clearTimeout(player.timer);
+
 	// enable player controls
 	player.controls.scrubber.onchange = () => player.audio.currentTime = player.controls.scrubber.value / player.controls.scrubber.max * player.audio.duration;
 	player.controls.playbackToggle.onclick = function (forcePlay) {
