@@ -150,7 +150,7 @@ async function playNext() {
 	while (Array.isArray(tags) && tags.length != 0 && !tags.some(element => [track.title, track.artist, track.album, ...(track.tags || []), ...(track.biomes || [])].includes(element)));
 
 	// update audio element
-	player.audio.src = "assets/music/" + track.path
+	player.audio.src = "assets/music/" + track.object
 
 	// update player displayed album cover
 	let albumCover = trackMeta.albums[track.album];

@@ -15,6 +15,33 @@
 		"Chase the Skies": "chase_the_skies.jpg",
 		"Chaos Cubed": "chaos_cubed.jpg"
 	},
+	"todo": [
+		"minecraft/sounds/random/click.ogg",
+		"minecraft/sounds/random/click_stereo.ogg",
+		"minecraft/sounds/records/11.ogg",
+		"minecraft/sounds/records/13.ogg",
+		"minecraft/sounds/records/5.ogg",
+		"minecraft/sounds/records/blocks.ogg",
+		"minecraft/sounds/records/bounce.ogg",
+		"minecraft/sounds/records/cat.ogg",
+		"minecraft/sounds/records/chirp.ogg",
+		"minecraft/sounds/records/creator.ogg",
+		"minecraft/sounds/records/creator_music_box.ogg",
+		"minecraft/sounds/records/far.ogg",
+		"minecraft/sounds/records/flurry.ogg",
+		"minecraft/sounds/records/lava_chicken.ogg",
+		"minecraft/sounds/records/mall.ogg",
+		"minecraft/sounds/records/mellohi.ogg",
+		"minecraft/sounds/records/otherside.ogg",
+		"minecraft/sounds/records/pigstep.ogg",
+		"minecraft/sounds/records/precipice.ogg",
+		"minecraft/sounds/records/relic.ogg",
+		"minecraft/sounds/records/stal.ogg",
+		"minecraft/sounds/records/strad.ogg",
+		"minecraft/sounds/records/tears.ogg",
+		"minecraft/sounds/records/wait.ogg",
+		"minecraft/sounds/records/ward.ogg"
+	],
 	"tracks": [
 		{
 			"title": "A Familiar Room",
@@ -24,7 +51,7 @@
 				"creative_j",
 				"survival"
 			],
-			"path": "game/a_familiar_room.ogg"
+			"object": "minecraft/sounds/music/game/a_familiar_room.ogg"
 		},
 		{
 			"title": "Aerie",
@@ -39,7 +66,7 @@
 				"old_growth_taiga",
 				"swamp"
 			],
-			"path": "game/swamp/aerie.ogg"
+			"object": "minecraft/sounds/music/game/swamp/aerie.ogg"
 		},
 		{
 			"title": "Alpha",
@@ -48,7 +75,7 @@
 			"tags": [
 				"credits"
 			],
-			"path": "game/end/alpha.ogg"
+			"object": "minecraft/sounds/music/game/end/alpha.ogg"
 		},
 		{
 			"title": "An Ordinary Day",
@@ -63,7 +90,7 @@
 				"snowy_slopes",
 				"sulfur_caves"
 			],
-			"path": "game/an_ordinary_day.ogg"
+			"object": "minecraft/sounds/music/game/an_ordinary_day.ogg"
 		},
 		{
 			"title": "Ancestry",
@@ -75,7 +102,7 @@
 			"biomes": [
 				"deep_dark"
 			],
-			"path": "game/ancestry.ogg"
+			"object": "minecraft/sounds/music/game/ancestry.ogg"
 		},
 		{
 			"title": "Aria Math",
@@ -84,7 +111,7 @@
 			"tags": [
 				"creative"
 			],
-			"path": "game/creative/aria_math.ogg"
+			"object": "minecraft/sounds/music/game/creative/aria_math.ogg"
 		},
 		{
 			"title": "Axolotl",
@@ -96,7 +123,7 @@
 			"biomes": [
 				"under_water"
 			],
-			"path": "game/water/axolotl.ogg"
+			"object": "minecraft/sounds/music/game/water/axolotl.ogg"
 		},
 		{
 			"title": "Ballad of the Cats",
@@ -111,7 +138,7 @@
 				"soulsand_valley",
 				"crimson_forest"
 			],
-			"path": "game/nether/ballad_of_the_cats.ogg"
+			"object": "minecraft/sounds/music/game/nether/ballad_of_the_cats.ogg"
 		},
 		{
 			"title": "Beginning 2",
@@ -120,7 +147,7 @@
 			"tags": [
 				"menu"
 			],
-			"path": "menu/beginning_2.ogg"
+			"object": "minecraft/sounds/music/menu/beginning_2.ogg"
 		},
 		{
 			"title": "Below and Above",
@@ -134,7 +161,7 @@
 			"biomes": [
 				"cherry_grove"
 			],
-			"path": "game/below_and_above.ogg"
+			"object": "minecraft/sounds/music/game/below_and_above.ogg"
 		},
 		{
 			"title": "Biome Fest",
@@ -143,7 +170,7 @@
 			"tags": [
 				"creative"
 			],
-			"path": "game/creative/biome_fest.ogg"
+			"object": "minecraft/sounds/music/game/creative/biome_fest.ogg"
 		},
 		{
 			"title": "Blind Spots",
@@ -152,7 +179,7 @@
 			"tags": [
 				"creative"
 			],
-			"path": "game/creative/blind_spots.ogg"
+			"object": "minecraft/sounds/music/game/creative/blind_spots.ogg"
 		},
 		{
 			"title": "Boss",
@@ -161,7 +188,7 @@
 				"end",
 				"dragon"
 			],
-			"path": "game/end/boss.ogg"
+			"object": "minecraft/sounds/music/game/end/boss.ogg"
 		},
 		{
 			"title": "Broken Clocks",
@@ -175,7 +202,7 @@
 			"biomes": [
 				"forest"
 			],
-			"path": "game/broken_clocks.ogg"
+			"object": "minecraft/sounds/music/game/broken_clocks.ogg"
 		},
 		{
 			"title": "Bromeliad",
@@ -192,7 +219,7 @@
 				"jungle",
 				"sparse_jungle"
 			],
-			"path": "game/bromeliad.ogg"
+			"object": "minecraft/sounds/music/game/bromeliad.ogg"
 		},
 		{
 			"title": "Chrysopoeia",
@@ -204,7 +231,7 @@
 			"biomes": [
 				"crimson_forest"
 			],
-			"path": "game/nether/crimson_forest/chrysopoeia.ogg"
+			"object": "minecraft/sounds/music/game/nether/crimson_forest/chrysopoeia.ogg"
 		},
 		{
 			"title": "Clark",
@@ -216,7 +243,7 @@
 				"creative_j"
 			],
 			"biomes": [],
-			"path": "game/clark.ogg"
+			"object": "minecraft/sounds/music/game/clark.ogg"
 		},
 		{
 			"title": "Comforting Memories",
@@ -232,7 +259,7 @@
 				"grove",
 				"old_growth_taiga"
 			],
-			"path": "game/comforting_memories.ogg"
+			"object": "minecraft/sounds/music/game/comforting_memories.ogg"
 		},
 		{
 			"title": "Concrete Halls",
@@ -247,7 +274,7 @@
 				"soulsand_valley",
 				"crimson_forest"
 			],
-			"path": "game/nether/concrete_halls.ogg"
+			"object": "minecraft/sounds/music/game/nether/concrete_halls.ogg"
 		},
 		{
 			"title": "Crescent Dunes",
@@ -260,7 +287,7 @@
 				"badlands",
 				"desert"
 			],
-			"path": "game/crescent_dunes.ogg"
+			"object": "minecraft/sounds/music/game/crescent_dunes.ogg"
 		},
 		{
 			"title": "Danny",
@@ -285,7 +312,7 @@
 				"sparse_jungle",
 				"stony_peaks"
 			],
-			"path": "game/danny.ogg"
+			"object": "minecraft/sounds/music/game/danny.ogg"
 		},
 		{
 			"title": "Dead Voxel",
@@ -300,7 +327,7 @@
 				"soulsand_valley",
 				"crimson_forest"
 			],
-			"path": "game/nether/dead_voxel.ogg"
+			"object": "minecraft/sounds/music/game/nether/dead_voxel.ogg"
 		},
 		{
 			"title": "Deeper",
@@ -314,7 +341,7 @@
 				"dripstone_caves",
 				"sulfur_caves"
 			],
-			"path": "game/deeper.ogg"
+			"object": "minecraft/sounds/music/game/deeper.ogg"
 		},
 		{
 			"title": "Dragon Fish",
@@ -326,7 +353,7 @@
 			"biomes": [
 				"under_water"
 			],
-			"path": "game/water/dragon_fish.ogg"
+			"object": "minecraft/sounds/music/game/water/dragon_fish.ogg"
 		},
 		{
 			"title": "Dreiton",
@@ -335,7 +362,7 @@
 			"tags": [
 				"creative"
 			],
-			"path": "game/creative/dreiton.ogg"
+			"object": "minecraft/sounds/music/game/creative/dreiton.ogg"
 		},
 		{
 			"title": "Dry Hands",
@@ -357,7 +384,7 @@
 				"sparse_jungle",
 				"stony_peaks"
 			],
-			"path": "game/dry_hands.ogg"
+			"object": "minecraft/sounds/music/game/dry_hands.ogg"
 		},
 		{
 			"title": "Ebb",
@@ -375,7 +402,7 @@
 				"sulfur_caves",
 				"swamp"
 			],
-			"path": "game/ebb.ogg"
+			"object": "minecraft/sounds/music/game/ebb.ogg"
 		},
 		{
 			"title": "Echo in the Wind",
@@ -390,7 +417,7 @@
 				"flower_forest",
 				"lush_caves"
 			],
-			"path": "game/echo_in_the_wind.ogg"
+			"object": "minecraft/sounds/music/game/echo_in_the_wind.ogg"
 		},
 		{
 			"title": "Eld Unknown",
@@ -406,7 +433,7 @@
 				"stony_peaks",
 				"sulfur_caves"
 			],
-			"path": "game/eld_unknown.ogg"
+			"object": "minecraft/sounds/music/game/eld_unknown.ogg"
 		},
 		{
 			"title": "Endless",
@@ -422,7 +449,7 @@
 				"stony_peaks",
 				"sulfur_caves"
 			],
-			"path": "game/endless.ogg"
+			"object": "minecraft/sounds/music/game/endless.ogg"
 		},
 		{
 			"title": "Featherfall",
@@ -439,7 +466,7 @@
 				"flower_forest",
 				"lush_caves"
 			],
-			"path": "game/featherfall.ogg"
+			"object": "minecraft/sounds/music/game/featherfall.ogg"
 		},
 		{
 			"title": "Firebugs",
@@ -454,7 +481,7 @@
 				"old_growth_taiga",
 				"swamp"
 			],
-			"path": "game/swamp/firebugs.ogg"
+			"object": "minecraft/sounds/music/game/swamp/firebugs.ogg"
 		},
 		{
 			"title": "Fireflies",
@@ -468,7 +495,7 @@
 			"biomes": [
 				"desert"
 			],
-			"path": "game/fireflies.ogg"
+			"object": "minecraft/sounds/music/game/fireflies.ogg"
 		},
 		{
 			"title": "Floating Dream",
@@ -485,7 +512,7 @@
 				"lush_caves",
 				"old_growth_taiga"
 			],
-			"path": "game/floating_dream.ogg"
+			"object": "minecraft/sounds/music/game/floating_dream.ogg"
 		},
 		{
 			"title": "Floating Trees",
@@ -494,7 +521,7 @@
 			"tags": [
 				"menu"
 			],
-			"path": "menu/floating_trees.ogg"
+			"object": "minecraft/sounds/music/menu/floating_trees.ogg"
 		},
 		{
 			"title": "Haggstrom",
@@ -519,7 +546,7 @@
 				"sparse_jungle",
 				"stony_peaks"
 			],
-			"path": "game/haggstrom.ogg"
+			"object": "minecraft/sounds/music/game/haggstrom.ogg"
 		},
 		{
 			"title": "Haunt Muskie",
@@ -528,7 +555,7 @@
 			"tags": [
 				"creative"
 			],
-			"path": "game/creative/haunt_muskie.ogg"
+			"object": "minecraft/sounds/music/game/creative/haunt_muskie.ogg"
 		},
 		{
 			"title": "Home",
@@ -547,7 +574,7 @@
 				"meadow",
 				"sparse_jungle"
 			],
-			"path": "game/home.ogg"
+			"object": "minecraft/sounds/music/game/home.ogg"
 		},
 		{
 			"title": "Infinite Amethyst",
@@ -560,7 +587,7 @@
 				"dripstone_caves",
 				"sulfur_caves"
 			],
-			"path": "game/infinite_amethyst.ogg"
+			"object": "minecraft/sounds/music/game/infinite_amethyst.ogg"
 		},
 		{
 			"title": "Key",
@@ -584,7 +611,7 @@
 				"old_growth_taiga",
 				"sparse_jungle"
 			],
-			"path": "game/key.ogg"
+			"object": "minecraft/sounds/music/game/key.ogg"
 		},
 		{
 			"title": "komorebi",
@@ -594,7 +621,7 @@
 				"survival",
 				"creative_j"
 			],
-			"path": "game/komorebi.ogg"
+			"object": "minecraft/sounds/music/game/komorebi.ogg"
 		},
 		{
 			"title": "Labyrinthine",
@@ -609,7 +636,7 @@
 				"old_growth_taiga",
 				"swamp"
 			],
-			"path": "game/swamp/labyrinthine.ogg"
+			"object": "minecraft/sounds/music/game/swamp/labyrinthine.ogg"
 		},
 		{
 			"title": "Left to Bloom",
@@ -631,7 +658,7 @@
 				"old_growth_taiga",
 				"sparse_jungle"
 			],
-			"path": "game/left_to_bloom.ogg"
+			"object": "minecraft/sounds/music/game/left_to_bloom.ogg"
 		},
 		{
 			"title": "Lilypad",
@@ -646,7 +673,7 @@
 				"frozen_peaks",
 				"grove"
 			],
-			"path": "game/lilypad.ogg"
+			"object": "minecraft/sounds/music/game/lilypad.ogg"
 		},
 		{
 			"title": "Living Mice",
@@ -672,7 +699,7 @@
 				"sparse_jungle",
 				"stony_peaks"
 			],
-			"path": "game/living_mice.ogg"
+			"object": "minecraft/sounds/music/game/living_mice.ogg"
 		},
 		{
 			"title": "Memories",
@@ -690,7 +717,7 @@
 				"flower_forest",
 				"forest"
 			],
-			"path": "game/memories.ogg"
+			"object": "minecraft/sounds/music/game/memories.ogg"
 		},
 		{
 			"title": "Mice on Venus",
@@ -714,7 +741,7 @@
 				"sparse_jungle",
 				"stony_peaks"
 			],
-			"path": "game/mice_on_venus.ogg"
+			"object": "minecraft/sounds/music/game/mice_on_venus.ogg"
 		},
 		{
 			"title": "Minecraft",
@@ -732,7 +759,7 @@
 				"lush_caves",
 				"old_growth_taiga"
 			],
-			"path": "game/minecraft.ogg"
+			"object": "minecraft/sounds/music/game/minecraft.ogg"
 		},
 		{
 			"title": "Moog City 2",
@@ -741,7 +768,7 @@
 			"tags": [
 				"menu"
 			],
-			"path": "menu/moog_city_2.ogg"
+			"object": "minecraft/sounds/music/menu/moog_city_2.ogg"
 		},
 		{
 			"title": "Mutation",
@@ -750,7 +777,7 @@
 			"tags": [
 				"menu"
 			],
-			"path": "menu/mutation.ogg"
+			"object": "minecraft/sounds/music/menu/mutation.ogg"
 		},
 		{
 			"title": "Nightly",
@@ -770,7 +797,7 @@
 				"stony_peaks",
 				"sulfur_caves"
 			],
-			"path": "game/nightly.ogg"
+			"object": "minecraft/sounds/music/game/nightly.ogg"
 		},
 		{
 			"title": "One More Day",
@@ -790,7 +817,7 @@
 				"old_growth_taiga",
 				"snowy_slopes"
 			],
-			"path": "game/one_more_day.ogg"
+			"object": "minecraft/sounds/music/game/one_more_day.ogg"
 		},
 		{
 			"title": "O's Piano",
@@ -804,7 +831,7 @@
 			"biomes": [
 				"lush_caves"
 			],
-			"path": "game/os_piano.ogg"
+			"object": "minecraft/sounds/music/game/os_piano.ogg"
 		},
 		{
 			"title": "Oxygène",
@@ -828,7 +855,7 @@
 				"old_growth_taiga",
 				"sparse_jungle"
 			],
-			"path": "game/oxygene.ogg"
+			"object": "minecraft/sounds/music/game/oxygene.ogg"
 		},
 		{
 			"title": "pokopoko",
@@ -844,7 +871,7 @@
 				"snowy_slopes",
 				"sulfur_caves"
 			],
-			"path": "game/pokopoko.ogg"
+			"object": "minecraft/sounds/music/game/pokopoko.ogg"
 		},
 		{
 			"title": "Puzzlebox",
@@ -854,7 +881,7 @@
 				"survival",
 				"creative_j"
 			],
-			"path": "game/puzzlebox.ogg"
+			"object": "minecraft/sounds/music/game/puzzlebox.ogg"
 		},
 		{
 			"title": "Rubedo",
@@ -862,7 +889,7 @@
 			"album": "Nether Update",
 			"tags": [],
 			"biomes": [],
-			"path": "game/nether/nether_wastes/rubedo.ogg"
+			"object": "minecraft/sounds/music/game/nether/nether_wastes/rubedo.ogg"
 		},
 		{
 			"title": "Shores",
@@ -882,7 +909,7 @@
 				"old_growth_taiga",
 				"sulfur_caves"
 			],
-			"path": "game/shores.ogg"
+			"object": "minecraft/sounds/music/game/shores.ogg"
 		},
 		{
 			"title": "Shuniji",
@@ -894,7 +921,7 @@
 			"biomes": [
 				"under_water"
 			],
-			"path": "game/water/shuniji.ogg"
+			"object": "minecraft/sounds/music/game/water/shuniji.ogg"
 		},
 		{
 			"title": "So Below",
@@ -907,7 +934,7 @@
 				"basalt_deltas",
 				"soulsand_valley"
 			],
-			"path": "game/nether/soulsand_valley/so_below.ogg"
+			"object": "minecraft/sounds/music/game/nether/soulsand_valley/so_below.ogg"
 		},
 		{
 			"title": "Stand Tall",
@@ -922,7 +949,7 @@
 				"snowy_slopes",
 				"stony_peaks"
 			],
-			"path": "game/stand_tall.ogg"
+			"object": "minecraft/sounds/music/game/stand_tall.ogg"
 		},
 		{
 			"title": "Subwoofer Lullaby",
@@ -949,7 +976,7 @@
 				"sparse_jungle",
 				"stony_peaks"
 			],
-			"path": "game/subwoofer_lullaby.ogg"
+			"object": "minecraft/sounds/music/game/subwoofer_lullaby.ogg"
 		},
 		{
 			"title": "Sweden",
@@ -967,7 +994,7 @@
 				"lush_caves",
 				"old_growth_taiga"
 			],
-			"path": "game/sweden.ogg"
+			"object": "minecraft/sounds/music/game/sweden.ogg"
 		},
 		{
 			"title": "Taswell",
@@ -976,7 +1003,7 @@
 			"tags": [
 				"creative"
 			],
-			"path": "game/creative/taswell.ogg"
+			"object": "minecraft/sounds/music/game/creative/taswell.ogg"
 		},
 		{
 			"title": "The End",
@@ -988,7 +1015,7 @@
 			"biomes": [
 				"end"
 			],
-			"path": "game/end/the_end.ogg"
+			"object": "minecraft/sounds/music/game/end/the_end.ogg"
 		},
 		{
 			"title": "Warmth",
@@ -1003,7 +1030,7 @@
 				"soulsand_valley",
 				"crimson_forest"
 			],
-			"path": "game/nether/warmth.ogg"
+			"object": "minecraft/sounds/music/game/nether/warmth.ogg"
 		},
 		{
 			"title": "Watcher",
@@ -1013,7 +1040,7 @@
 				"survival",
 				"creative_j"
 			],
-			"path": "game/watcher.ogg"
+			"object": "minecraft/sounds/music/game/watcher.ogg"
 		},
 		{
 			"title": "Wending",
@@ -1029,7 +1056,7 @@
 				"stony_peaks",
 				"sulfur_caves"
 			],
-			"path": "game/wending.ogg"
+			"object": "minecraft/sounds/music/game/wending.ogg"
 		},
 		{
 			"title": "Wet Hands",
@@ -1051,7 +1078,7 @@
 				"sparse_jungle",
 				"stony_peaks"
 			],
-			"path": "game/wet_hands.ogg"
+			"object": "minecraft/sounds/music/game/wet_hands.ogg"
 		},
 		{
 			"title": "yakusoku",
@@ -1061,7 +1088,7 @@
 				"survival",
 				"creative_j"
 			],
-			"path": "game/yakusoku.ogg"
+			"object": "minecraft/sounds/music/game/yakusoku.ogg"
 		}
 	]
 }
