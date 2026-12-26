@@ -9,6 +9,10 @@ const click = new Audio("assets/click.mp3");
 let trackMeta;
 /** track exclusivity tags */
 let tags;
+/** Minecraft asset index */
+let assetIndex;
+/** track sources list */
+let trackSrc = {};
 
 // setup function
 async function setup() {
@@ -19,6 +23,27 @@ async function setup() {
 	// fetch new <main> code
 	player.html = await fetch("assets/player.html")
 		.then(response => response.text());
+
+
+	// build track sources list
+	// fetch Minecraft version manifest
+	let manifest = await fetch("https://piston-meta.mojang.com/mc/game/version_manifest.json")
+		.then(response => response.json());
+	// fetch `client.json` from manifest
+	let client = await fetch(manifest.versions[0].url)
+		.then(response => response.json());
+	// fetch asset index from `client.json`
+	assetIndex = await fetch(client.assetIndex.url)
+		.then(response => response.json());
+
+	// get asset index keys
+	let asset = Object.keys(assetIndex.objects);
+
+	// build track sources list
+	for (let i of asset) {
+		if (/minecraft\/sounds\/(?:music|records)\/[^]*/.test(i))
+			trackSrc[i] = assetIndex.objects[i].hash;
+	}
 }
 
 // main function
@@ -150,7 +175,9 @@ async function playNext() {
 	while (Array.isArray(tags) && tags.length != 0 && !tags.some(element => [track.title, track.artist, track.album, ...(track.tags || []), ...(track.biomes || [])].includes(element)));
 
 	// update audio element
-	player.audio.src = "assets/music/" + track.object
+	player.audio.src = "https://resources.download.minecraft.net/"
+		+ trackSrc[track.object].substr(0, 2) + "/"
+		+ trackSrc[track.object];
 
 	// update player displayed album cover
 	let albumCover = trackMeta.albums[track.album];
