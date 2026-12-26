@@ -72,7 +72,10 @@ function main() {
 
 	// enable click sound for interactable page elements
 	[...document.querySelectorAll("input[type='range']"), ...document.querySelectorAll(".img-small-button"), document.getElementById("temp-tagSwitcher")]
-		.forEach(element => element.addEventListener("click", () => { click.currentTime = 0; click.play(); }));
+		.forEach(element => element.addEventListener("click", () => {
+			click.currentTime = 0;
+			click.play();
+		}));
 	// adjust click volume
 	click.volume = .25;
 
@@ -88,17 +91,17 @@ function main() {
 	// init audio playback sync to custom player
 	player.audio.ontimeupdate = () => {
 		// synchronize scrubber position
-		player.controls.scrubber.value = player.audio.currentTime
-			? player.controls.scrubber.max * player.audio.currentTime / player.audio.duration
-			: 0;
+		player.controls.scrubber.value = player.audio.currentTime ?
+			player.controls.scrubber.max * player.audio.currentTime / player.audio.duration :
+			0;
 		// update time parameters
 		for (let i of ["currentTime", "duration"]) {
 			const element = player.controls[i],
 				timestamp = player.audio[i];
 			if (isNaN(timestamp)) element.innerHTML = "-:--";
-			else element.innerHTML = Math.floor(timestamp / 60).toString()
-				+ ":"
-				+ Math.floor(timestamp - (Math.floor(timestamp / 60) * 60)).toString().padStart(2, 0);
+			else element.innerHTML = Math.floor(timestamp / 60).toString() +
+				":" +
+				Math.floor(timestamp - (Math.floor(timestamp / 60) * 60)).toString().padStart(2, 0);
 		};
 	};
 
@@ -114,7 +117,8 @@ function main() {
 			while (player.controls.playbackType.value != (this.value - 1) * -2)
 				player.controls.playbackType.onclick();
 
-			await playNext(); player.audio.pause();
+			await playNext();
+			player.audio.pause();
 		}
 
 	};
@@ -125,7 +129,8 @@ function main() {
 		if (player.controls.playbackType) {
 			// disable player controls
 			player.controls.scrubber.onchange = undefined;
-			player.controls.playbackToggle.onclick = undefined; player.controls.playbackToggle.src = "assets/player/play.png";
+			player.controls.playbackToggle.onclick = undefined;
+			player.controls.playbackToggle.src = "assets/player/play.png";
 			player.controls.restartTrack.onclick = undefined;
 
 			// clear player info
@@ -178,9 +183,9 @@ async function playNext() {
 	while (Array.isArray(tags) && tags.length != 0 && !tags.some(element => [track.title, track.artist, track.album, ...(track.tags || []), ...(track.biomes || [])].includes(element)));
 
 	// update audio element
-	player.audio.src = "https://resources.download.minecraft.net/"
-		+ trackSrc[track.object].substr(0, 2) + "/"
-		+ trackSrc[track.object];
+	player.audio.src = "https://resources.download.minecraft.net/" +
+		trackSrc[track.object].substr(0, 2) + "/" +
+		trackSrc[track.object];
 
 	// update player displayed album cover
 	let albumCover = trackMeta.albums[track.album];
@@ -189,15 +194,15 @@ async function playNext() {
 
 	// update player track metadata
 	for (let i of ["title", "artist", "album"])
-		player.track[i].innerHTML
-			= (track[i] || "???");
+		player.track[i].innerHTML = (track[i] || "???");
 
 	// attempt audio playback
 	try {
 		await player.audio.play();
 		player.controls.playbackToggle.src = "assets/player/pause.png"; // indicator to pause on success
-	}
-	catch { player.controls.playbackToggle.src = "assets/player/play.png"; } // indicator to play on fail
+	} catch {
+		player.controls.playbackToggle.src = "assets/player/play.png";
+	} // indicator to play on fail
 }
 
 // execute setup function; then main function
