@@ -79,6 +79,7 @@ input[type=range]:active {
 input[type=range]::-moz-range-thumb {
 	border: none;
 	border-radius: 0;
+	background-color: transparent;
 	background-image: url("assets/player/slider_handle.png");
 	background-size: cover;
 	width: calc(4px * var(--scale-modifier));
