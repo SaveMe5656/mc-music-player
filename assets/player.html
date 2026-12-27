@@ -14,7 +14,7 @@
   </div>
   <br>
   <div id="player" style="display: inline-block">
-    <input id="player-scrubber" type="range" class="player-duration" value="0" title></input>
+    <input id="player-scrubber" type="range" class="player-duration" value="0" />
     <br>
     <img id="player-restartTrack" class="img-small-button" src="assets/player/restartTrack.png">
     <img id="player-playbackToggle" class="img-small-button" src="assets/player/play.png">
@@ -27,7 +27,15 @@
   </div>
 <!--/div-->
 <br>
-<img id="temp-tagSwitcher">
+<div id="settings" style="display: inline-block;">
+  <img id="volume-button" class="img-small-button" src="assets/player/volume-1.png">
+  <input id="volume-scrubber" type="range" max="1" step=".1" />
+</div>
+<br>
+<div id="temp-tagSwitcher-container" style="display:inline-block">
+  <span>Mode:</span>
+  <img id="temp-tagSwitcher" style="vertical-align: top;">
+</div>
 <br><br>
 <span>
   More to come soon,<br>

@@ -61,10 +61,45 @@ div.format,
 	--text-shadow-color: #2a2a2a;
 }
 
+input[type=range] {
+	appearance: none;
+	-webkit-appearance: none;
+	background-color: transparent;
+	background-image: url("assets/player/slider.png");
+	background-size: cover;
+	width: calc(24px * var(--scale-modifier));
+	height: calc(6px * var(--scale-modifier));
+	cursor: pointer;
+}
+
+input[type=range]:active {
+	cursor: ew-resize;
+}
+
+input[type=range]::-moz-range-thumb {
+	border: none;
+	border-radius: 0;
+	background-image: url("assets/player/slider_handle.png");
+	background-size: cover;
+	width: calc(4px * var(--scale-modifier));
+	height: calc(6px * var(--scale-modifier));
+}
+
+input[type=range]::-webkit-slider-thumb {
+	appearance: none;
+	-webkit-appearance: none;
+	border: none;
+	border-radius: 0;
+	background-image: url("assets/player/slider_handle.png");
+	background-size: cover;
+	width: calc(4px * var(--scale-modifier));
+	height: calc(6px * var(--scale-modifier));
+}
+
 input.player-duration {
 	appearance: none;
 	-webkit-appearance: none;
-	background-image: url("assets/player/slider.png");
+	background-image: url("assets/player/slider_playback.png");
 	background-size: cover;
 	width: calc(100px * var(--scale-modifier));
 	height: calc(10px * var(--scale-modifier));
@@ -76,13 +111,13 @@ input.player-duration:active {
 }
 
 input.player-duration:hover {
-	background-image: url("assets/player/slider_highlighted.png");
+	background-image: url("assets/player/slider_playback_highlighted.png");
 }
 
 input.player-duration::-moz-range-thumb {
 	border: none;
 	border-radius: 0;
-	background-image: url("assets/player/slider_handle.png");
+	background-image: url("assets/player/slider_playback_handle.png");
 	background-size: cover;
 	width: calc(7px * var(--scale-modifier));
 	height: calc(10px * var(--scale-modifier));
@@ -93,7 +128,7 @@ input.player-duration::-webkit-slider-thumb {
 	-webkit-appearance: none;
 	border: none;
 	border-radius: 0;
-	background-image: url("assets/player/slider_handle.png");
+	background-image: url("assets/player/slider_playback_handle.png");
 	background-size: cover;
 	width: calc(7px * var(--scale-modifier));
 	height: calc(10px * var(--scale-modifier));
@@ -102,6 +137,11 @@ input.player-duration::-webkit-slider-thumb {
 .img-small-button {
 	cursor: pointer;
 	height: calc(6px*var(--scale-modifier));
+}
+
+div.spacer {
+	display: inline-block;
+	width: calc(attr(size px) * var(--scale-modifier));
 }
 
 #temp-tagSwitcher {

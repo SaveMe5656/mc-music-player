@@ -70,6 +70,16 @@ function main() {
 		}
 	};
 
+	// init volume slider
+	document.getElementById("volume-scrubber").onchange = () => {
+		player.audio.volume = document.getElementById("volume-scrubber").value;
+		document.getElementById("volume-button").src = "assets/player/volume-" + (+!!+player.audio.volume) + ".png";
+	};
+	document.getElementById("volume-button").onclick = () => {
+		document.getElementById("volume-scrubber").value = player.audio.volume = (+!+document.getElementById("volume-scrubber").value) * .5;
+		document.getElementById("volume-button").src = "assets/player/volume-" + (+!!player.audio.volume) + ".png";
+	};
+
 	// enable click sound for interactable page elements
 	[...document.querySelectorAll("input[type='range']"), ...document.querySelectorAll(".img-small-button"), document.getElementById("temp-tagSwitcher")]
 		.forEach(element => element.addEventListener("click", () => {
@@ -180,7 +190,12 @@ async function playNext() {
 		track = trackMeta.tracks[Math.floor(Math.random() * trackMeta.tracks.length)];
 	}
 	// retry if track doesn't match given parameters
-	while (Array.isArray(tags) && tags.length != 0 && !tags.some(element => [track.title, track.artist, track.album, ...(track.tags || []), ...(track.biomes || [])].includes(element)));
+	while (
+		Array.isArray(tags) &&
+		tags.length != 0 &&
+		!tags.some(element => [track.title, track.artist, track.album, ...(track.tags || []), ...(track.biomes || [])].includes(element))
+	);
+	/* to do: type prefixes ("foo:bar") */
 
 	// update audio element
 	player.audio.src = "https://resources.download.minecraft.net/" +
