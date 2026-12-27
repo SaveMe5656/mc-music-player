@@ -4,7 +4,7 @@ let player = {
 	audio: new Audio
 };
 /** click sound */
-const click = new Audio("assets/click.mp3");
+let click;
 /** music JSON metadata @type {object} */
 let trackMeta;
 /** track exclusivity tags */
@@ -44,6 +44,14 @@ async function setup() {
 		if (/minecraft\/sounds\/(?:music|records)\/[^]*/.test(i))
 			trackSrc[i] = assetIndex.objects[i].hash;
 	}
+
+	// get click sound
+	let clickHash = assetIndex.objects["minecraft/sounds/random/click_stereo.ogg"].hash;
+	click = new Audio(
+		"https://resources.download.minecraft.net/" +
+		clickHash.substr(0, 2) + "/" +
+		clickHash
+	);
 }
 
 // main function
